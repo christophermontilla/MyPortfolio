@@ -3,7 +3,7 @@ name: Portfolio CI
 on:
   push:
     branches:
-      - "dev/Christopher"
+      - "dev/christopher"
       - develop
   pull_request:
     branches:
