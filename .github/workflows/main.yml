@@ -1,0 +1,23 @@
+name: Portfolio CI
+
+on:
+  push:
+    branches:
+      - "dev/**"
+      - develop
+  pull_request:
+    branches:
+      - develop
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check portfolio files
+        run: |
+          test -f index.html
+          test -f style.css
+          echo "Portfolio files found successfully!"
